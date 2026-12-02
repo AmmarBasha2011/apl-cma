@@ -1,0 +1,18 @@
+{
+  "name": "cma",
+  "version": "1.0.0",
+  "title": "مكتبة cma للغة APL",
+  "description": "استراتيجية التطور CMA-ES. كلمات عربية للغة APL تلف حزمة cma.",
+  "entry": "cma_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cma"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cma"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cma"
+}
